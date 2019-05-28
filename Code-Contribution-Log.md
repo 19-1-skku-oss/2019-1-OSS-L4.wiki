@@ -1,0 +1,25 @@
+조우림  
+
+## [MM-10281] Support for Android split screen  
+https://github.com/mattermost/mattermost-mobile/pull/2825  
+
+Mattermost 앱이 안드로이드 Split mode에서 사용불가능함.  
+Android Manifest 수정과 React Lifecycle 체크하여 앱 재실행 로직 추가로 해결
+
+## [MM-13879] Add Edit profile button to RHS menu and own profile pop-over  
+hthttps://github.com/mattermost/mattermost-mobile/pull/2832  
+
+자신의 프로필을 누를 때 바로 Edit Profile 화면으로 가지 않게 수정.  
+Sidebar에 Edit Profile 버튼 추가 및 설정에서 Edit Profile 갈때, 혹은 자신 Profile에서 Edit Profile 갈때  
+각 Transition 지원.  
+
+## [MM-15303] Migrate "Preference.DeleteCategory" to Sync by default  
+https://github.com/mattermost/mattermost-server/pull/10927
+
+Migrate 관련 
+
+## [MM-15304] Migrate "Preference.DeleteCategoryAndName" to Sync by default  
+https://github.com/19-1-skku-oss/2019-1-OSS-L4/projects/2#card-21981633  
+
+Migrate 관련
+
