@@ -7,7 +7,7 @@ Mattermost 앱이 안드로이드 Split mode에서 사용불가능함.
 Android Manifest 수정과 React Lifecycle 체크하여 앱 재실행 로직 추가로 해결
 
 ## [MM-13879] Add Edit profile button to RHS menu and own profile pop-over  
-hthttps://github.com/mattermost/mattermost-mobile/pull/2832  
+https://github.com/mattermost/mattermost-mobile/pull/2832  
 
 자신의 프로필을 누를 때 바로 Edit Profile 화면으로 가지 않게 수정.  
 Sidebar에 Edit Profile 버튼 추가 및 설정에서 Edit Profile 갈때, 혹은 자신 Profile에서 Edit Profile 갈때  
