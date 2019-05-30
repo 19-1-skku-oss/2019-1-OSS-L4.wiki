@@ -19,12 +19,12 @@ https://github.com/mattermost/mattermost-mobile/pull/2845
 Post Long-press 메뉴가 화면 orientation 전환시 제대로 표시 안되는 문제 해결
 
 ## [MM-15303] Migrate "Preference.DeleteCategory" to Sync by default  
-
+https://github.com/mattermost/mattermost-server/pull/10927
 
 `Preference.DeleteCategory` Synchronization 함수로 변경
 
 ## [MM-15304] Migrate "Preference.DeleteCategoryAndName" to Sync by default  
-https://github.com/19-1-skku-oss/2019-1-OSS-L4/projects/2#card-21981633  
+https://github.com/mattermost/mattermost-server/pull/10940
 
 `Preference.DeleteCategoryAndName` Synchronization 함수로 변경
 
