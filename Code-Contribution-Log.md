@@ -13,6 +13,11 @@ https://github.com/mattermost/mattermost-mobile/pull/2832
 Sidebar에 Edit Profile 버튼 추가 및 설정에서 Edit Profile 갈때, 혹은 자신 Profile에서 Edit Profile 갈때  
 각 Transition 지원.  
 
+[MM-14105] Long-press menu cannot be dragged up when rotating device to landscape while menu is open
+https://github.com/mattermost/mattermost-mobile/pull/2845
+
+Post Long-press 메뉴가 화면 orientation 전환시 제대로 표시 안되는 문제 해결
+
 ## [MM-15303] Migrate "Preference.DeleteCategory" to Sync by default  
 
 
