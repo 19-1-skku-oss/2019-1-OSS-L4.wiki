@@ -14,7 +14,7 @@ Sidebar에 Edit Profile 버튼 추가 및 설정에서 Edit Profile 갈때, 혹�
 각 Transition 지원.  
 
 ## [MM-15303] Migrate "Preference.DeleteCategory" to Sync by default  
-https://github.com/mattermost/mattermost-server/pull/10927
+
 
 Migrate 관련 
 
@@ -23,3 +23,9 @@ https://github.com/19-1-skku-oss/2019-1-OSS-L4/projects/2#card-21981633
 
 Migrate 관련
 
+김승현
+
+## [MM-15795] Migrate "Session.GetSessions" to Sync by default
+https://github.com/mattermost/mattermost-server/pull/11000
+
+Migrate 관련
